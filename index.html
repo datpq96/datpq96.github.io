@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dat Pham – Project Finance &amp; Capital Raising</title>
+<meta name="description" content="Dat Pham leads capital-raising transactions with domestic and international investment funds and credit institutions for industrial, infrastructure and urban development projects in Vietnam.">
+<meta name="theme-color" content="#0E1B2C">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Dat Pham – Project Finance &amp; Capital Raising">
+<meta property="og:description" content="Capital raising and project finance for industrial, infrastructure and urban development projects in Vietnam.">
+<meta property="og:url" content="https://datpq96.github.io/">
+<meta property="og:image" content="https://datpq96.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  color-scheme: light;
+  --ink:#0E1B2C; --ink2:#1D2F45; --paper:#F7F5F0; --card:#FFFFFF;
+  --line:#E2DDD2; --mut:#5E6878; --mut2:#8A919C;
+  --acc:#B4622A; --acc-soft:#F4E6DA;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Inter","Helvetica Neue",Arial,sans-serif;
+  --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:500;line-height:1.15;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-inline:24px}
+section{padding-block:88px;scroll-margin-top:64px}
+.num{font-variant-numeric:tabular-nums}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+
+/* nav */
+.top{position:sticky;top:0;z-index:20;background:rgba(247,245,240,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:24px;height:60px}
+.logo{font-family:var(--serif);font-size:21px;font-weight:600;text-decoration:none;letter-spacing:-.01em}
+.logo span{color:var(--acc)}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{font-size:14px;font-weight:500;color:var(--mut);text-decoration:none;padding:8px 12px;border-radius:6px}
+.nav a:hover,.nav a:focus-visible{color:var(--ink);background:rgba(14,27,44,.06);outline:none}
+.nav a.cta{background:var(--ink);color:#fff}
+.nav a.cta:hover{background:var(--ink2);color:#fff}
+
+/* hero */
+.hero{padding-block:96px 80px}
+.hero .grid{display:grid;grid-template-columns:1.35fr 1fr;gap:64px;align-items:end}
+.hero h1{font-family:var(--serif);font-size:clamp(44px,6.6vw,84px);letter-spacing:-.025em;margin-top:18px}
+.hero h1 em{font-style:italic;color:var(--acc)}
+.hero .lead{margin-top:24px;font-size:19px;color:var(--mut);max-width:34em}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600;text-decoration:none;padding:12px 20px;border-radius:8px;border:1px solid var(--ink)}
+.btn.pri{background:var(--ink);color:#fff}
+.btn.pri:hover{background:var(--ink2)}
+.btn.sec:hover{background:rgba(14,27,44,.05)}
+.stats{border-top:2px solid var(--ink);display:grid;grid-template-columns:1fr 1fr}
+.stats div{padding:20px 0 18px;border-bottom:1px solid var(--line)}
+.stats div:nth-child(odd){padding-right:20px;border-right:1px solid var(--line)}
+.stats div:nth-child(even){padding-left:20px}
+.stats b{display:block;font-family:var(--serif);font-weight:500;font-size:38px;line-height:1.05;letter-spacing:-.02em}
+.stats b small{font-size:18px;color:var(--mut)}
+.stats span{display:block;margin-top:6px;font-size:13px;color:var(--mut);line-height:1.45}
+
+/* about / focus */
+.dark{background:var(--ink);color:#fff}
+.head{display:grid;grid-template-columns:1fr 1.6fr;gap:48px;margin-bottom:48px;align-items:start}
+.head h2{font-family:var(--serif);font-size:clamp(30px,3.8vw,44px);letter-spacing:-.015em;margin-top:12px}
+.head p{color:var(--mut);font-size:17px;padding-top:30px}
+.dark .head p{color:#B7C0CC}
+.focus{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(255,255,255,.18)}
+.focus article{padding:28px 28px 8px 0}
+.focus article+article{padding-left:28px;border-left:1px solid rgba(255,255,255,.18)}
+.focus .n{font-family:var(--serif);font-size:15px;color:var(--acc)}
+.focus h3{font-family:var(--serif);font-size:24px;margin-top:8px}
+.focus p{color:#B7C0CC;margin-top:10px;font-size:15px}
+.focus ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.focus li{font-size:14px;color:#DDE3EA;padding-left:16px;position:relative}
+.focus li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:1px;background:var(--acc)}
+
+/* projects */
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.proj .img{aspect-ratio:16/9;background:#E9E4DA;overflow:hidden}
+.proj .img img{width:100%;height:100%;object-fit:cover}
+.proj .body{padding:24px 26px 26px;display:flex;flex-direction:column;flex:1}
+.proj .meta{display:flex;justify-content:space-between;gap:12px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mut2)}
+.proj .meta .sec{color:var(--acc)}
+.proj h3{font-family:var(--serif);font-size:26px;margin-top:8px}
+.proj p{color:var(--mut);margin-top:10px;font-size:15px}
+.proj dl{margin:18px 0 0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.proj dl div{padding:12px 12px 12px 0}
+.proj dl div+div{padding-left:12px;border-left:1px solid var(--line)}
+.proj dt{font-size:12px;color:var(--mut2)}
+.proj dd{margin:2px 0 0;font-weight:600;font-size:15px}
+.proj .fin{margin-top:16px;padding:12px 14px;border-radius:8px;background:var(--acc-soft);font-size:14px;line-height:1.5}
+.proj .fin b{color:var(--acc)}
+.proj .more{margin-top:auto;padding-top:18px;font-size:14px;font-weight:600;text-decoration:none;color:var(--ink)}
+.proj .more:hover{color:var(--acc)}
+.proj .fig{font-size:11px;color:var(--mut2);padding:6px 10px 0 26px;font-style:italic}
+
+/* milestones */
+.ms{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.ms li{display:grid;grid-template-columns:150px 1fr auto;gap:24px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.ms time{font-family:var(--serif);font-size:20px}
+.ms .p{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--acc)}
+.ms h3{font-size:17px;font-weight:600;margin-top:4px;font-family:var(--sans)}
+.ms .src{font-size:13px;color:var(--mut);text-decoration:none;white-space:nowrap}
+.ms .src:hover{color:var(--acc)}
+
+/* contact */
+.contact{text-align:center}
+.contact h2{font-family:var(--serif);font-size:clamp(32px,4.4vw,52px);letter-spacing:-.02em;margin-top:14px}
+.contact p{color:#B7C0CC;margin:16px auto 0;max-width:36em;font-size:17px}
+.contact .actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:32px}
+.contact .btn{border-color:#fff;color:#fff}
+.contact .btn.pri{background:#fff;color:var(--ink)}
+.contact .btn.pri:hover{background:#E8ECF1}
+.contact .btn.sec:hover{background:rgba(255,255,255,.08)}
+.foot{background:var(--ink);color:#7F8A99;font-size:13px;padding:22px 0 30px;border-top:1px solid rgba(255,255,255,.1)}
+.foot .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:900px){
+  .hero .grid,.head{grid-template-columns:1fr;gap:32px}
+  .head p{padding-top:0}
+  .focus{grid-template-columns:1fr}
+  .focus article,.focus article+article{padding:24px 0 20px;border-left:0;border-bottom:1px solid rgba(255,255,255,.18)}
+  .projects{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  section{padding-block:64px}
+  .hero{padding-block:56px 56px}
+  .nav a:not(.cta){display:none}
+  .stats b{font-size:30px}
+  .proj dl{grid-template-columns:1fr 1fr}
+  .proj dl div:nth-child(3){grid-column:1/-1;padding-left:0;border-left:0;border-top:1px solid var(--line)}
+  .ms li{grid-template-columns:1fr;gap:4px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#">Dat Pham<span>.</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#focus">Focus</a>
+      <a href="#projects">Projects</a>
+      <a href="#milestones">Milestones</a>
+      <a class="cta" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <span class="kicker">Project Finance &amp; Capital Raising · Vietnam</span>
+      <h1>Financing the projects that <em>build</em> the region.</h1>
+      <p class="lead">I lead capital-raising transactions with domestic and international investment funds and credit institutions, structuring financing for industrial, infrastructure and urban development projects in Vietnam.</p>
+      <div class="actions">
+        <a class="btn pri" href="#projects">View projects</a>
+        <a class="btn sec" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="stats">
+      <div><b class="num">4</b><span>projects currently led across four sectors</span></div>
+      <div><b class="num">~97 <small>ha</small></b><span>of land under development</span></div>
+      <div><b class="num">VND 275 <small>bn</small></b><span>project financing signed in 2026</span></div>
+      <div><b class="num">2</b><span>financing agreements closed in 2026</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="focus" class="dark">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="kicker">What I do</span><h2>From approved project to funded project.</h2></div>
+      <p>I work with project owners to turn approved developments into bankable investments — preparing the financing case, engaging lenders and investors, and carrying transactions through to signed agreements.</p>
+    </div>
+    <div class="focus">
+      <article>
+        <div class="n">01</div>
+        <h3>Capital raising</h3>
+        <p>Sourcing debt and equity for project companies.</p>
+        <ul><li>Commercial banks</li><li>Provincial development investment funds</li><li>Domestic &amp; international investment funds</li></ul>
+      </article>
+      <article>
+        <div class="n">02</div>
+        <h3>Project finance structuring</h3>
+        <p>Building a financing plan lenders can approve.</p>
+        <ul><li>Financing plans &amp; credit applications</li><li>Term sheets, loan &amp; security agreements</li><li>Shareholder approvals &amp; commitments</li></ul>
+      </article>
+      <article>
+        <div class="n">03</div>
+        <h3>Investor relations</h3>
+        <p>Presenting projects clearly to the people who fund them.</p>
+        <ul><li>Project information packages</li><li>Multilingual investor materials</li><li>Legal &amp; approval milestone tracking</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="kicker">Selected projects</span><h2>Projects I currently lead.</h2></div>
+      <p>Industrial parks, water infrastructure, agro-processing and urban development in northern Vietnam.</p>
+    </div>
+    <div class="projects">
+      <article class="proj">
+        <div class="img"><img src="assets/img/an-my-hung.svg" alt="An My Hung Urban Area (illustration)" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="sec">Urban development</span><span>Tuyen Quang</span></div>
+          <h3>An My Hung Urban Area</h3>
+          <p>A new 15.92-hectare urban area on National Roads 2 and 2D, with townhouses, villas, commercial lots, underground power and telecoms, and a dedicated wastewater treatment plant.</p>
+          <dl><div><dt>Site area</dt><dd class="num">15.92 ha</dd></div><div><dt>Products</dt><dd>Townhouses, villas</dd></div><div><dt>Completion</dt><dd>Q3 2028</dd></div></dl>
+          <div class="fin"><b>VND 240 bn</b> project financing agreement signed with MB (Military Commercial Joint Stock Bank), Tuyen Quang Branch — Nov 2026.</div>
+          <a class="more" href="https://datpq.netlify.app/du-an/an-my-hung/" target="_blank" rel="noopener">Project details (Vietnamese) →</a>
+        </div>
+      </article>
+      <article class="proj">
+        <div class="img"><img src="assets/img/phu-lam.jpg" alt="Phu Lam clean water plant – 1/500 master plan" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="sec">Water infrastructure</span><span>Tuyen Quang</span></div>
+          <h3>Phu Lam Clean Water Plant</h3>
+          <p>A groundwater extraction and treatment plant supplying domestic water to My Lam ward and surrounding areas, developed in two phases by Phu Lam GLOBAL JSC.</p>
+          <dl><div><dt>Capacity</dt><dd class="num">6,000 m³/day</dd></div><div><dt>Site area</dt><dd class="num">3.66 ha</dd></div><div><dt>Investment</dt><dd class="num">VND 68 bn</dd></div></dl>
+          <div class="fin"><b>VND 35 bn</b> investment credit agreement signed with the Tuyen Quang Development Investment Fund — Jul 2026.</div>
+          <a class="more" href="https://datpq.netlify.app/du-an/phu-lam/" target="_blank" rel="noopener">Project details (Vietnamese) →</a>
+        </div>
+      </article>
+      <article class="proj">
+        <div class="img"><img src="assets/img/thai-giang.jpg" alt="Thai Giang Industrial Cluster – aerial rendering" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="sec">Industrial park</span><span>Hung Yen</span></div>
+          <h3>Thai Giang Industrial Cluster</h3>
+          <p>A 74.96-hectare industrial cluster in Tay Thai Ninh commune, with 51.46 ha of industrial land in 8 lots and connections to Diem Dien port and Hai Phong.</p>
+          <dl><div><dt>Site area</dt><dd class="num">74.96 ha</dd></div><div><dt>Industrial land</dt><dd class="num">51.46 ha</dd></div><div><dt>Lots</dt><dd class="num">8</dd></div></dl>
+          <div class="fin">Established by Decision 707/QĐ-UBND (Apr 2025); 1/500 detailed plan approved Jun 2025.</div>
+          <a class="more" href="https://datpq.netlify.app/du-an/thai-giang/en.html" target="_blank" rel="noopener">Project details (English) →</a>
+        </div>
+      </article>
+      <article class="proj">
+        <div class="img"><img src="assets/img/kia-tang.jpg" alt="Kia Tang tea factory – rendering" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="sec">Agro-processing</span><span>Tuyen Quang</span></div>
+          <h3>Kia Tang Specialty Tea Factory</h3>
+          <p>A specialty tea processing plant set among high-mountain tea hills in Hong Thai commune, with a showroom introducing local tea culture.</p>
+          <dl><div><dt>Capacity</dt><dd class="num">5,000 kg/day</dd></div><div><dt>Site area</dt><dd class="num">2.5 ha</dd></div><div><dt>Investment</dt><dd class="num">VND 35 bn</dd></div></dl>
+          <div class="fin">Investment policy adjusted Jun 2026; construction and operation planned Q4 2026 – Q4 2027.</div>
+          <a class="more" href="https://datpq.netlify.app/du-an/kia-tang/" target="_blank" rel="noopener">Project details (Vietnamese) →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="milestones" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="kicker">Recent milestones</span><h2>Latest updates.</h2></div>
+      <p>Financing and approval milestones across the projects.</p>
+    </div>
+    <ol class="ms">
+      <li><time>Nov 2026</time><div><div class="p">An My Hung Urban Area</div><h3>VND 240 bn financing agreement signed with MB Tuyen Quang</h3></div><a class="src" href="https://www.facebook.com/share/p/1A2V5vm8u2/" target="_blank" rel="noopener">Source: MB Tuyen Quang ↗</a></li>
+      <li><time>Jul 2026</time><div><div class="p">Phu Lam Clean Water Plant</div><h3>VND 35 bn investment credit agreement with the Tuyen Quang Development Investment Fund</h3></div><a class="src" href="http://quydtpt.tuyenquang.gov.vn/DetailView/13555/5/Quy-Dau-tu-phat-trien-tinh-Tuyen-Quang-ky-ket-hop-dong-tin-dung-dau-tu-Du-an-Nha-may-khai-thac-va-cung-cap-nuoc-sinh-hoat-cho-phuong-My-Lam-tinh-Tuyen-Quang-va-cac-khu-vuc-lan-can.html" target="_blank" rel="noopener">Source: Tuyen Quang DIF ↗</a></li>
+      <li><time>Jun 2026</time><div><div class="p">Kia Tang Specialty Tea Factory</div><h3>Provincial People's Committee adjusts the investment policy (3rd adjustment)</h3></div><span></span></li>
+      <li><time>Jun 2025</time><div><div class="p">Thai Giang Industrial Cluster</div><h3>1/500 detailed master plan approved</h3></div><span></span></li>
+      <li><time>Apr 2025</time><div><div class="p">Thai Giang Industrial Cluster</div><h3>Industrial cluster formally established (74.96 ha)</h3></div><span></span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="contact" class="dark contact">
+  <div class="wrap">
+    <span class="kicker">Contact</span>
+    <h2>Let's talk about your next project.</h2>
+    <p>Open to conversations with project owners, lenders and investors interested in industrial, infrastructure and urban development in Vietnam.</p>
+    <div class="actions">
+      <a class="btn pri" href="https://datpq.netlify.app/" target="_blank" rel="noopener">Project updates (Vietnamese)</a>
+    </div>
+  </div>
+</section>
+<footer class="foot">
+  <div class="wrap"><span>© 2026 Dat Pham</span><span>Project images are renderings or planning drawings; the An My Hung image is an illustration.</span></div>
+</footer>
+
+</body>
+</html>
