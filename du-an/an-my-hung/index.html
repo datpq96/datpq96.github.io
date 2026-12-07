@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Khu đô thị An Mỹ Hưng – Tuyên Quang</title>
+<meta name="description" content="Khu đô thị An Mỹ Hưng quy mô 15,92 ha tại phường Bình Thuận, tỉnh Tuyên Quang: nhà phố liền kề, biệt thự, thương mại dịch vụ, hạ tầng đồng bộ.">
+<meta name="theme-color" content="#0F2E24">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap">
+<style>
+:root{
+  color-scheme: light;
+  --d1:#0F2E24; --d:#174A3A; --d2:#1E5C48;
+  --a:#C9A24A; --a-deep:#8F6F22; --a-soft:#F6EFD9;
+  --gr:#3E8E5E; --gr-soft:#E4F1E8;
+  --g0:#F5F7F3; --line:#DCE4DE;
+  --tx:#1B2B24; --mut:#56685F; --cr:#C6D8CD; --w:#FFFFFF;
+  --f:"Be Vietnam Pro","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--w);color:var(--tx);font-family:var(--f);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.2;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-inline:24px}
+section{padding-block:84px;scroll-margin-top:68px}
+.num{font-variant-numeric:tabular-nums}
+.soft{background:var(--g0)}
+.dark{background:var(--d1);color:var(--w)}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(15,46,36,.96);backdrop-filter:blur(8px);border-bottom:3px solid var(--a)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--w);text-decoration:none;font-weight:800;letter-spacing:.04em;white-space:nowrap}
+.mark{width:30px;height:30px;flex:none}
+.brand small{display:block;font-weight:500;font-size:11px;letter-spacing:.12em;color:var(--cr)}
+.nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{color:var(--cr);text-decoration:none;font-size:14px;font-weight:500;padding:8px 11px;border-radius:6px;white-space:nowrap}
+.nav a:hover,.nav a:focus-visible{color:var(--w);background:rgba(255,255,255,.08);outline:none}
+.nav a.back{border:1px solid rgba(255,255,255,.25);color:var(--w)}
+
+/* hero */
+.hero{position:relative;background:var(--d1);color:var(--w);overflow:hidden;padding:0}
+.hero .art{position:absolute;top:0;bottom:0;right:-40px;width:58%;opacity:.95}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(100deg,var(--d1) 0%,var(--d1) 40%,rgba(15,46,36,.75) 55%,rgba(15,46,36,.15) 80%,rgba(15,46,36,0) 100%)}
+.hero .wrap{position:relative;padding-block:84px 96px;min-height:600px;display:flex;flex-direction:column;justify-content:center}
+.hero .inner{max-width:610px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--a)}
+.hero h1{font-size:clamp(34px,5vw,58px);font-weight:800;letter-spacing:-.01em;margin-top:10px}
+.hero .lead{margin-top:18px;color:var(--cr);font-size:17px;max-width:50ch}
+.stats{display:grid;grid-template-columns:repeat(4,auto);gap:28px 36px;margin-top:40px;justify-content:start}
+.stats b{display:block;font-size:30px;font-weight:800;color:var(--w);line-height:1.1}
+.stats span{font-size:13px;color:var(--cr)}
+.hero .cap{position:absolute;right:24px;bottom:22px;font-size:12px;font-style:italic;color:rgba(255,255,255,.7)}
+
+/* headings */
+.head{margin-bottom:40px;max-width:880px}
+.head h2{font-size:clamp(26px,3.4vw,38px);font-weight:800;margin-top:8px}
+.head p{margin-top:12px;color:var(--mut);font-size:17px}
+.dark .head p{color:var(--cr)}
+
+/* owner */
+.owner{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:start}
+.owner .name{font-size:24px;font-weight:800;color:var(--d);margin-top:8px}
+.owner p{margin-top:14px;color:var(--mut);text-align:justify}
+.facts{display:grid;border-top:1px solid var(--line)}
+.facts div{display:grid;grid-template-columns:160px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.facts .k{color:var(--mut)}
+.facts .v{font-weight:600}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--w);border:1px solid var(--line);border-radius:12px;padding:26px}
+.ic{width:44px;height:44px;border-radius:10px;background:var(--a-soft);color:var(--a-deep);display:grid;place-items:center;margin-bottom:16px}
+.card h3{font-size:18px;font-weight:700}
+.card p{margin-top:8px;color:var(--mut);font-size:15px}
+
+/* location */
+.loc{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+.compass{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:18px}
+.compass text{font-family:var(--f)}
+.links{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.links li{display:grid;grid-template-columns:132px 1fr;gap:16px;padding:16px 18px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:12px}
+.links b{color:var(--a);font-size:15px}
+.links span{color:var(--cr);font-size:15px}
+
+/* land use */
+.landbar{display:flex;height:46px;border-radius:10px;overflow:hidden;margin-bottom:14px;border:1px solid var(--line)}
+.landbar i{display:block;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:36px;font-size:13px;color:var(--mut)}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.c-tm{background:#C9A24A}.c-o{background:#D9785B}.c-tdc{background:#E7B49E}.c-ht{background:#B9A79A}
+.c-mn{background:#7FA7C9}.c-vh{background:#9B8BC4}.c-cx{background:#3E8E5E}.c-tt{background:#8CC49E}.c-gt{background:#C9D1CC}
+.plan{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:start}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);font-weight:600;background:var(--g0)}
+td.r,th.r{text-align:right;white-space:nowrap}
+td .sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px;vertical-align:0}
+tr.sub td{color:var(--mut);font-size:13.5px}
+tr.sub td:first-child{padding-left:28px}
+tr.sum td{font-weight:700;color:var(--d);border-bottom:2px solid var(--d)}
+.note{background:var(--w);border:1px solid var(--line);border-left:4px solid var(--a);border-radius:10px;padding:24px}
+.note .big{font-size:52px;font-weight:800;color:var(--d);line-height:1}
+.note .big small{font-size:22px}
+.note h3{font-size:18px;font-weight:700;margin-top:10px}
+.note p{color:var(--mut);margin-top:8px;font-size:15px}
+.ph{margin-top:20px;display:grid;place-items:center;text-align:center;aspect-ratio:16/9;border-radius:10px;border:1px dashed #B8C7BE;background:var(--g0);color:var(--mut);font-size:14px;padding:16px}
+
+/* products */
+.prods{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.prod{background:var(--w);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.prod .top2{padding:26px 26px 20px;background:var(--d);color:var(--w)}
+.prod:nth-child(2) .top2{background:var(--d2)}
+.prod:nth-child(3) .top2{background:#5E4A1A}
+.prod .tag{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--a)}
+.prod h3{font-size:22px;font-weight:800;margin-top:6px}
+.prod .area{margin-top:12px;font-size:30px;font-weight:800;line-height:1}
+.prod .area small{font-size:15px;font-weight:500;color:var(--cr);margin-left:4px}
+.prod dl{margin:0;padding:6px 26px;display:grid}
+.prod dl div{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.prod dl div:last-child{border-bottom:0}
+.prod dt{color:var(--mut)}
+.prod dd{margin:0;font-weight:600;text-align:right}
+.prod p{padding:0 26px 26px;color:var(--mut);font-size:15px}
+
+/* amenities */
+.items{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.item{border-top:3px solid var(--a);padding:22px 4px 6px}
+.item .n{font-size:28px;font-weight:800;color:var(--w)}
+.item .n small{font-size:14px;font-weight:600;color:var(--cr)}
+.item h3{font-size:16px;font-weight:700;margin-top:4px}
+.item p{font-size:14px;color:var(--cr);margin-top:6px}
+
+/* infra */
+.infra{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--w)}
+.infra > div{padding:22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.infra > div:nth-child(4n){border-right:0}
+.infra > div:nth-last-child(-n+4){border-bottom:0}
+.infra > div.hl{background:var(--a-soft)}
+.infra h3{font-size:14px;font-weight:700;color:var(--a-deep);text-transform:uppercase;letter-spacing:.06em}
+.infra .n{font-size:22px;font-weight:800;color:var(--d);margin-top:8px}
+.infra p{font-size:14px;color:var(--mut);margin-top:6px}
+
+/* timeline */
+.tl{position:relative;margin:0;padding:0;list-style:none}
+.tl::before{content:"";position:absolute;left:150px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl li{display:grid;grid-template-columns:150px 1fr;gap:0 36px;padding-bottom:30px;position:relative}
+.tl li::after{content:"";position:absolute;left:144px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--w);border:3px solid var(--a)}
+.tl li.hot::after{background:var(--a)}
+.tl li.future::after{border-style:dashed;border-color:var(--gr)}
+.tl time{font-weight:700;color:var(--d);text-align:right;padding-right:24px;font-variant-numeric:tabular-nums}
+.tl h3{font-size:17px;font-weight:700}
+.tl p{color:var(--mut);font-size:15px;margin-top:4px}
+.tl .doc{text-decoration:none;display:inline-block;margin-top:8px;font-size:12px;font-weight:600;color:var(--a-deep);background:var(--a-soft);padding:3px 10px;border-radius:20px}
+
+/* footer */
+.foot{background:var(--d1);color:var(--cr);padding:36px 0;font-size:14px}
+.foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot a{color:var(--w);text-decoration:none;font-weight:600}
+
+@media (max-width:960px){
+  .owner,.plan,.loc{grid-template-columns:1fr}
+  .cards,.items,.prods{grid-template-columns:1fr 1fr}
+  .infra{grid-template-columns:1fr 1fr}
+  .infra > div{border-right:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
+  .infra > div:nth-child(2n){border-right:0!important}
+  .stats{grid-template-columns:repeat(2,auto)}
+  .hero .art{width:100%;right:0;opacity:.35}
+  .hero .shade{background:linear-gradient(180deg,rgba(15,46,36,.6),rgba(15,46,36,.95))}
+}
+@media (max-width:640px){
+  section{padding-block:60px}
+  .top .wrap{height:56px}
+  .brand small{display:none}
+  .nav a:not(.back){display:none}
+  .hero .wrap{padding-block:56px 72px;min-height:0}
+  .cards,.items,.prods,.infra{grid-template-columns:1fr}
+  .infra > div{border-right:0!important}
+  .facts div,.links li{grid-template-columns:1fr;gap:2px}
+  .tl::before{left:7px}
+  .tl li{grid-template-columns:1fr;padding-left:32px}
+  .tl li::after{left:1px}
+  .tl time{text-align:left;padding:0}
+  .hero .cap{display:none}
+  table{font-size:13px}
+  .landbar{height:34px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="12" width="8" height="17" rx="1" fill="#C9A24A"/><rect x="12" y="5" width="8" height="24" rx="1" fill="#fff"/><rect x="21" y="15" width="8" height="14" rx="1" fill="#3E8E5E"/></svg>
+      <span>AN MỸ HƯNG<small>KHU ĐÔ THỊ MỚI</small></span>
+    </a>
+    <nav class="nav" aria-label="Mục lục">
+      <a href="#tong-quan">Tổng quan</a>
+      <a href="#vi-tri">Vị trí</a>
+      <a href="#quy-hoach">Quy hoạch</a>
+      <a href="#san-pham">Sản phẩm</a>
+      <a href="#tien-ich">Tiện ích</a>
+      <a href="#ha-tang">Hạ tầng</a>
+      <a href="#tien-do">Pháp lý &amp; tiến độ</a>
+      <a class="back" href="/#projects">← Các dự án</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <!-- Hình minh họa trừu tượng (không phải bản đồ quy hoạch) – thay bằng phối cảnh khi có -->
+  <svg class="art" viewBox="0 0 700 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <rect width="700" height="600" fill="#143D30"/>
+    <g fill="none" stroke="#2C5E4C" stroke-width="1">
+      <path d="M0 120H700M0 260H700M0 400H700M0 520H700M120 0V600M260 0V600M400 0V600M540 0V600"/>
+    </g>
+    <path d="M-20 470 C 180 430, 330 330, 720 300" stroke="#C9A24A" stroke-width="22" fill="none" opacity=".9"/>
+    <path d="M-20 470 C 180 430, 330 330, 720 300" stroke="#0F2E24" stroke-width="2" stroke-dasharray="14 12" fill="none"/>
+    <path d="M330 -10 L 360 620" stroke="#E2D2A6" stroke-width="12" fill="none" opacity=".55"/>
+    <g fill="#1E5C48">
+      <rect x="40" y="40" width="70" height="66" rx="4"/><rect x="130" y="40" width="110" height="66" rx="4"/>
+      <rect x="40" y="135" width="200" height="40" rx="4"/><rect x="40" y="190" width="200" height="55" rx="4"/>
+      <rect x="380" y="40" width="140" height="66" rx="4"/><rect x="545" y="40" width="130" height="66" rx="4"/>
+      <rect x="390" y="135" width="130" height="110" rx="4"/><rect x="40" y="280" width="120" height="100" rx="4"/>
+      <rect x="560" y="130" width="115" height="115" rx="4"/><rect x="420" y="410" width="250" height="90" rx="4"/>
+      <rect x="40" y="520" width="250" height="70" rx="4"/>
+    </g>
+    <g fill="#3E8E5E"><circle cx="210" cy="320" r="38"/><rect x="380" y="275" width="70" height="22" rx="11"/><circle cx="610" cy="560" r="26"/><rect x="545" y="150" width="0" height="0"/></g>
+    <g fill="#C9A24A" opacity=".85"><rect x="470" y="300" width="90" height="70" rx="4"/><rect x="390" y="40" width="40" height="66" rx="4"/></g>
+    <g fill="#E7B49E" opacity=".75"><rect x="160" y="40" width="20" height="66"/><rect x="40" y="135" width="200" height="12"/></g>
+  </svg>
+  <div class="shade"></div>
+  <div class="wrap">
+    <div class="inner">
+      <span class="eyebrow">Khu đô thị mới · Tuyên Quang</span>
+      <h1>Khu đô thị An Mỹ Hưng</h1>
+      <p class="lead">Khu đô thị quy mô gần 16 ha tại phường Bình Thuận và xã Nhữ Khê, tỉnh Tuyên Quang, bám trục Quốc lộ 2 và Quốc lộ 2D, đồng bộ hạ tầng kỹ thuật và hạ tầng xã hội.</p>
+      <div class="stats">
+        <div><b class="num">15,92 ha</b><span>tổng diện tích</span></div>
+        <div><b class="num">52,9%</b><span>giao thông &amp; hạ tầng</span></div>
+        <div><b class="num">13</b><span>vườn hoa, công viên</span></div>
+        <div><b class="num">2028</b><span>dự kiến hoàn thành</span></div>
+      </div>
+    </div>
+  </div>
+  <span class="cap">Hình minh họa</span>
+</section>
+
+<section id="chu-dau-tu">
+  <div class="wrap owner">
+    <div>
+      <span class="eyebrow">Chủ đầu tư</span>
+      <div class="name">Công ty Cổ phần Đầu tư An Mỹ Hưng</div>
+      <p>Công ty Cổ phần Đầu tư An Mỹ Hưng là chủ đầu tư dự án Khu đô thị An Mỹ Hưng – khu đô thị mới đồng bộ hạ tầng kỹ thuật và hạ tầng xã hội, được UBND tỉnh Tuyên Quang phê duyệt Quy hoạch chi tiết tỷ lệ 1/500.</p>
+    </div>
+    <div class="facts">
+      <div><span class="k">Địa điểm dự án</span><span class="v">Phường Bình Thuận và xã Nhữ Khê, tỉnh Tuyên Quang</span></div>
+      <div><span class="k">Quy mô</span><span class="v">159.220 m² (khoảng 15,92 ha)</span></div>
+      <div><span class="k">Chấp thuận nhà đầu tư</span><span class="v">QĐ 58/QĐ-UBND ngày 08/02/2022 của UBND tỉnh Tuyên Quang</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="tong-quan" class="soft">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Tổng quan dự án</span>
+      <h2>Khu đô thị mới đồng bộ giữa trung tâm Tuyên Quang</h2>
+      <p>Dự án được quy hoạch với hệ thống giao thông nội bộ rộng, cấp điện và viễn thông đi ngầm, trạm xử lý nước thải riêng, cùng trường mầm non, nhà văn hóa, khu thể dục thể thao, các vườn cây xanh và trung tâm thương mại dịch vụ.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
+        <h3>Địa điểm</h3>
+        <p>Phường Bình Thuận và xã Nhữ Khê, tỉnh Tuyên Quang (trước đây là phường Đội Cấn, thành phố Tuyên Quang và xã Đội Bình, huyện Yên Sơn).</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l5-3v14M14 21V5l5 3v13"/></svg></div>
+        <h3>Loại hình</h3>
+        <p>Khu đô thị mới đồng bộ hạ tầng kỹ thuật và hạ tầng xã hội, tổng diện tích 159.220 m² (khoảng 15,92 ha).</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div>
+        <h3>Sản phẩm</h3>
+        <p>Nhà phố liền kề tối đa 5 tầng, biệt thự tối đa 3 tầng và các lô đất thương mại dịch vụ tại trung tâm khu đô thị.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="vi-tri" class="dark">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Vị trí &amp; kết nối</span>
+      <h2>Bám trục Quốc lộ 2 và Quốc lộ 2D</h2>
+      <p>Quốc lộ 2D đi qua dự án và đấu nối với Quốc lộ 2 – tuyến kết nối Tuyên Quang với Phú Thọ. Phía Bắc liền kề Trường THPT Sông Lô và Trường Tiểu học Sông Lô.</p>
+    </div>
+    <div class="loc">
+      <div class="compass">
+        <svg viewBox="0 0 440 380" role="img" aria-label="Sơ đồ ranh giới tiếp giáp của khu đất">
+          <rect x="120" y="95" width="200" height="190" rx="14" fill="#1E5C48" stroke="#C9A24A" stroke-width="2"/>
+          <text x="220" y="148" text-anchor="middle" fill="#fff" font-size="17" font-weight="800">KĐT An Mỹ Hưng</text>
+          <text x="220" y="170" text-anchor="middle" fill="#C6D8CD" font-size="13">15,92 ha</text>
+          <path d="M120 270 C 190 250, 260 238, 320 200" stroke="#C9A24A" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <text x="236" y="232" fill="#C9A24A" font-size="11" font-weight="700" transform="rotate(-14 236 232)">QL 2D</text>
+          <g font-size="12" fill="#C6D8CD">
+            <text x="220" y="30" text-anchor="middle" fill="#C9A24A" font-weight="700" font-size="12">BẮC</text>
+            <text x="220" y="52" text-anchor="middle">Trường THPT &amp; Tiểu học Sông Lô</text>
+            <text x="220" y="330" text-anchor="middle" fill="#C9A24A" font-weight="700">NAM</text>
+            <text x="220" y="352" text-anchor="middle">Khu dân cư dọc Quốc lộ 2</text>
+            <text x="62" y="180" text-anchor="middle" fill="#C9A24A" font-weight="700">TÂY</text>
+            <text x="62" y="200" text-anchor="middle">Đồi chè,</text>
+            <text x="62" y="216" text-anchor="middle">đồi cây hỗn hợp</text>
+            <text x="380" y="180" text-anchor="middle" fill="#C9A24A" font-weight="700">ĐÔNG</text>
+            <text x="380" y="200" text-anchor="middle">Khu dân cư</text>
+            <text x="380" y="216" text-anchor="middle">hiện có</text>
+          </g>
+          <g stroke="#C9A24A" stroke-width="1.5" opacity=".6"><path d="M220 62V90M220 290V316M110 190H124M316 190H330"/></g>
+        </svg>
+      </div>
+      <ul class="links">
+        <li><b>Quốc lộ 2</b><span>Tuyến kết nối Tuyên Quang – Phú Thọ, đi qua phía Đông dự án.</span></li>
+        <li><b>Quốc lộ 2D</b><span>Đi qua dự án, đấu nối với Quốc lộ 2; đoạn qua dự án lộ giới 38,5 m và 26,5 m, có đường gom hai bên.</span></li>
+        <li><b>Đường nội bộ</b><span>Lộ giới từ 12 m đến 38,5 m, có vỉa hè và dải cây xanh.</span></li>
+        <li><b>Trường học</b><span>Liền kề Trường THPT Sông Lô và Trường Tiểu học Sông Lô.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="quy-hoach">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Quy hoạch chi tiết 1/500</span>
+      <h2>Cơ cấu sử dụng đất 159.220 m²</h2>
+      <p>Theo Quyết định số 336/QĐ-UBND ngày 26/6/2025 của UBND tỉnh Tuyên Quang phê duyệt điều chỉnh cục bộ Quy hoạch chi tiết Khu đô thị An Mỹ Hưng.</p>
+    </div>
+    <div class="landbar" role="img" aria-label="Tỷ lệ các loại đất: giao thông và hạ tầng 52,9%, đất ở đô thị mới 33,1%, cây xanh 3,8%, thương mại dịch vụ 3,2%, còn lại là các loại đất khác">
+      <i class="c-o" style="width:33.1%"></i><i class="c-tm" style="width:3.2%"></i><i class="c-tdc" style="width:.8%"></i><i class="c-ht" style="width:2.1%"></i><i class="c-mn" style="width:.7%"></i><i class="c-vh" style="width:1.6%"></i><i class="c-cx" style="width:3.8%"></i><i class="c-tt" style="width:1.8%"></i><i class="c-gt" style="width:52.9%"></i>
+    </div>
+    <div class="legend">
+      <span><i class="c-o"></i>Đất ở đô thị mới</span><span><i class="c-tm"></i>Thương mại dịch vụ</span><span><i class="c-tdc"></i>Tái định cư</span><span><i class="c-ht"></i>Đất ở hiện trạng</span><span><i class="c-mn"></i>Mầm non</span><span><i class="c-vh"></i>Văn hóa</span><span><i class="c-cx"></i>Cây xanh</span><span><i class="c-tt"></i>Thể dục thể thao</span><span><i class="c-gt"></i>Giao thông &amp; hạ tầng kỹ thuật</span>
+    </div>
+    <div class="plan">
+      <table>
+        <thead><tr><th>Loại đất</th><th class="r">Diện tích (m²)</th><th class="r">Tỷ lệ</th></tr></thead>
+        <tbody>
+          <tr><td><span class="sw c-tm"></span>Đất thương mại dịch vụ</td><td class="r num">5.068,8</td><td class="r num">3,2%</td></tr>
+          <tr><td><span class="sw c-o"></span>Đất ở đô thị mới</td><td class="r num">52.623,1</td><td class="r num">33,1%</td></tr>
+          <tr class="sub"><td>Nhà phố liền kề</td><td class="r num">31.334,6</td><td class="r num">19,7%</td></tr>
+          <tr class="sub"><td>Biệt thự</td><td class="r num">10.095,9</td><td class="r num">6,3%</td></tr>
+          <tr class="sub"><td>Nhà ở xã hội</td><td class="r num">11.192,6</td><td class="r num">7,0%</td></tr>
+          <tr><td><span class="sw c-tdc"></span>Đất ở tái định cư</td><td class="r num">1.324,0</td><td class="r num">0,8%</td></tr>
+          <tr><td><span class="sw c-ht"></span>Đất ở hiện trạng</td><td class="r num">3.281,0</td><td class="r num">2,1%</td></tr>
+          <tr><td><span class="sw c-mn"></span>Đất trường mầm non</td><td class="r num">1.123,6</td><td class="r num">0,7%</td></tr>
+          <tr><td><span class="sw c-vh"></span>Đất văn hóa</td><td class="r num">2.601,6</td><td class="r num">1,6%</td></tr>
+          <tr><td><span class="sw c-cx"></span>Đất cây xanh</td><td class="r num">6.120,1</td><td class="r num">3,8%</td></tr>
+          <tr><td><span class="sw c-tt"></span>Đất thể dục thể thao</td><td class="r num">2.794,1</td><td class="r num">1,8%</td></tr>
+          <tr><td><span class="sw c-gt"></span>Đất giao thông, bãi đỗ xe và hạ tầng kỹ thuật</td><td class="r num">84.283,8</td><td class="r num">52,9%</td></tr>
+          <tr class="sum"><td>Tổng cộng</td><td class="r num">159.220,1</td><td class="r num">100%</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="note">
+          <div class="big num">52,9<small>%</small></div>
+          <h3>Dành cho giao thông và hạ tầng kỹ thuật</h3>
+          <p>Hơn một nửa diện tích dự án dành cho đường, bãi đỗ xe và hạ tầng kỹ thuật; mật độ đất ở thấp, nhiều không gian công cộng.</p>
+        </div>
+        <div class="ph">Mặt bằng quy hoạch tổng thể 1/500<br>đang cập nhật</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="san-pham" class="soft">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Sản phẩm</span>
+      <h2>Liền kề, biệt thự và thương mại dịch vụ</h2>
+      <p>Ba dòng sản phẩm theo chỉ tiêu quy hoạch được phê duyệt.</p>
+    </div>
+    <div class="prods">
+      <article class="prod">
+        <div class="top2"><span class="tag">LK-01 → LK-19</span><h3>Nhà phố liền kề</h3><div class="area num">31.334,6<small>m²</small></div></div>
+        <dl><div><dt>Tầng cao tối đa</dt><dd>5 tầng</dd></div><div><dt>Mật độ xây dựng</dt><dd class="num">74% – 100%</dd></div><div><dt>Khoảng lùi</dt><dd class="num">0 – 1,5 m</dd></div></dl>
+        <p>Bố trí dọc các tuyến đường nội bộ.</p>
+      </article>
+      <article class="prod">
+        <div class="top2"><span class="tag">BT-01 → BT-04</span><h3>Biệt thự</h3><div class="area num">10.095,9<small>m²</small></div></div>
+        <dl><div><dt>Tầng cao tối đa</dt><dd>3 tầng</dd></div><div><dt>Mật độ xây dựng</dt><dd class="num">45,8% – 77,8%</dd></div><div><dt>Khoảng lùi</dt><dd>Tối thiểu 3 m</dd></div></dl>
+        <p>4 khu biệt thự, mật độ xây dựng thấp, nhiều sân vườn.</p>
+      </article>
+      <article class="prod">
+        <div class="top2"><span class="tag">TM-01, TM-02</span><h3>Thương mại dịch vụ</h3><div class="area num">5.068,8<small>m²</small></div></div>
+        <dl><div><dt>Tầng cao tối đa</dt><dd>5 tầng</dd></div><div><dt>Mật độ xây dựng</dt><dd class="num">70% – 80%</dd></div><div><dt>Vị trí</dt><dd>Trung tâm khu đô thị</dd></div></dl>
+        <p>Kết hợp trường học, nhà văn hóa, công viên và bãi đỗ xe tạo không gian chung.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="tien-ich" class="dark">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Tiện ích &amp; hạ tầng xã hội</span>
+      <h2>Không gian sống đầy đủ tiện ích</h2>
+    </div>
+    <div class="items">
+      <div class="item"><div class="n num">13</div><h3>Vườn hoa, công viên</h3><p>Phân bố khắp khu đô thị, tổng 6.120,1 m² cây xanh công cộng.</p></div>
+      <div class="item"><div class="n num">1.123,6 <small>m²</small></div><h3>Trường mầm non</h3><p>Tối đa 3 tầng.</p></div>
+      <div class="item"><div class="n num">3</div><h3>Nhà văn hóa</h3><p>VH-01, VH-02, VH-03, tổng 2.601,6 m², tối đa 2 tầng.</p></div>
+      <div class="item"><div class="n num">2.794,1 <small>m²</small></div><h3>Khu thể dục thể thao</h3><p>Sân luyện tập, vui chơi cho cư dân.</p></div>
+      <div class="item"><div class="n num">3</div><h3>Bãi đỗ xe</h3><p>Tổng 3.895,8 m².</p></div>
+      <div class="item"><div class="n num">2</div><h3>Trung tâm thương mại dịch vụ</h3><p>Đặt tại trung tâm dự án.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="ha-tang">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Hạ tầng kỹ thuật</span>
+      <h2>Điện, viễn thông đi ngầm; xử lý nước thải riêng</h2>
+    </div>
+    <div class="infra">
+      <div><h3>Giao thông</h3><div class="n num">12 – 38,5 m</div><p>Mạng đường nội bộ; đường gom Quốc lộ 2D.</p></div>
+      <div class="hl"><h3>Xử lý nước thải</h3><div class="n num">740 m³/ngày đêm</div><p>Trạm xử lý tập trung phía Nam dự án; nước sau xử lý đạt cột A QCVN 14:2015/BTNMT.</p></div>
+      <div><h3>Cấp nước</h3><div class="n num">~930 m³/ngày đêm</div><p>Kết nối hệ thống cấp nước sạch khu vực trên Quốc lộ 2; mạng vòng, có họng cứu hỏa.</p></div>
+      <div class="hl"><h3>Cấp điện, chiếu sáng</h3><div class="n num">~6.700 kVA</div><p>Nguồn từ đường dây 35 kV; toàn bộ cáp điện, chiếu sáng đi ngầm; đèn tiết kiệm điện.</p></div>
+      <div><h3>Thoát nước</h3><div class="n">Riêng biệt</div><p>Thoát nước mưa và nước thải riêng, chia 2 lưu vực.</p></div>
+      <div><h3>Viễn thông</h3><div class="n">Cáp quang ngầm</div><p>Tín hiệu lấy trực tiếp từ trạm chuyển tiếp.</p></div>
+      <div><h3>Chất thải rắn</h3><div class="n">Thu gom theo giờ</div><p>Tập kết tại khu trạm xử lý, vận chuyển về khu xử lý tập trung.</p></div>
+      <div><h3>Bãi đỗ xe</h3><div class="n num">3.895,8 m²</div><p>3 bãi đỗ xe phân bố trong khu đô thị.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="tien-do" class="soft">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Pháp lý &amp; tiến độ</span>
+      <h2>Các mốc chính của dự án</h2>
+    </div>
+    <ol class="tl">
+      <li><time>11/02/2019</time><div><h3>Phê duyệt nhiệm vụ quy hoạch chi tiết</h3><p>UBND tỉnh Tuyên Quang phê duyệt nhiệm vụ quy hoạch chi tiết Khu đô thị An Mỹ Hưng.</p><span class="doc">QĐ 42/QĐ-UBND</span></div></li>
+      <li><time>13/9/2019</time><div><h3>Phê duyệt Quy hoạch chi tiết 1/500</h3><p>UBND tỉnh Tuyên Quang phê duyệt Quy hoạch chi tiết xây dựng Khu đô thị An Mỹ Hưng.</p><span class="doc">QĐ 332/QĐ-UBND</span></div></li>
+      <li><time>07/8/2021</time><div><h3>Chấp thuận chủ trương đầu tư</h3><p>UBND tỉnh Tuyên Quang chấp thuận chủ trương đầu tư Dự án Khu đô thị An Mỹ Hưng.</p><span class="doc">QĐ 460/QĐ-UBND</span></div></li>
+      <li><time>08/02/2022</time><div><h3>Chấp thuận nhà đầu tư</h3><p>UBND tỉnh Tuyên Quang chấp thuận Công ty Cổ phần Đầu tư An Mỹ Hưng là nhà đầu tư thực hiện dự án.</p><span class="doc">QĐ 58/QĐ-UBND</span></div></li>
+      <li><time>25/6/2025</time><div><h3>Điều chỉnh chủ trương đầu tư</h3><p>Điều chỉnh tiến độ thực hiện dự án: đầu tư xây dựng các công trình hạ tầng kỹ thuật và hoàn thành dự án từ Quý III/2026 đến Quý III/2028.</p><span class="doc">QĐ 328/QĐ-UBND</span></div></li>
+      <li><time>26/6/2025</time><div><h3>Điều chỉnh cục bộ quy hoạch</h3><p>UBND tỉnh Tuyên Quang phê duyệt điều chỉnh cục bộ Quy hoạch chi tiết Khu đô thị An Mỹ Hưng.</p><span class="doc">QĐ 336/QĐ-UBND</span></div></li>
+      <li><time>16/11/2026</time><div><h3>Ký kết hợp đồng tài trợ vốn với MB Tuyên Quang</h3><p>Ngân hàng TMCP Quân đội – Chi nhánh Tuyên Quang và Công ty Cổ phần Đầu tư An Mỹ Hưng ký kết hợp đồng tài trợ vốn 240 tỷ đồng cho dự án.</p><a class="doc" href="https://www.facebook.com/share/p/1A2V5vm8u2/" target="_blank" rel="noopener">Nguồn: MBBank CN Tuyên Quang ↗</a></div></li>
+      <li class="hot"><time>Hiện tại</time><div><h3>Hoàn tất bồi thường, giải phóng mặt bằng</h3><p>Hoàn tất các công việc cuối cùng của công tác bồi thường, giải phóng mặt bằng; chuẩn bị triển khai xây dựng hạ tầng.</p></div></li>
+      <li class="future"><time>Quý III/2028</time><div><h3>Dự kiến hoàn thành đầu tư dự án</h3><p>Đầu tư xây dựng các công trình hạ tầng kỹ thuật từ Quý III/2026 và hoàn thành đầu tư dự án theo QĐ 328/QĐ-UBND.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Khu đô thị An Mỹ Hưng · Công ty Cổ phần Đầu tư An Mỹ Hưng</span>
+    <a href="/#projects">← Xem các dự án khác</a>
+  </div>
+</footer>
+
+</body>
+</html>

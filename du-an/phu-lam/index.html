@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nhà máy nước sạch Phú Lâm</title>
+<meta name="description" content="Nhà máy khai thác và cung cấp nước sinh hoạt cho phường Mỹ Lâm, tỉnh Tuyên Quang – công suất đến 6.000 m³/ngày đêm, chủ đầu tư Công ty Cổ phần Phú Lâm GLOBAL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap">
+<style>
+:root{
+  color-scheme: light;
+  --d1:#06283D; --d:#0B3B5C; --d2:#134E73;
+  --a:#16A3C9; --a-deep:#0E7FA0; --a-soft:#E3F4FA;
+  --g0:#F4F8FA; --line:#D6E2E8;
+  --tx:#17303F; --mut:#5A6F7C; --cr:#BFD9E6; --w:#FFFFFF;
+  --f:"Be Vietnam Pro","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--w);color:var(--tx);font-family:var(--f);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.2;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-inline:24px}
+section{padding-block:84px;scroll-margin-top:68px}
+.num{font-variant-numeric:tabular-nums}
+.soft{background:var(--g0)}
+.dark{background:var(--d1);color:var(--w)}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(6,40,61,.96);backdrop-filter:blur(8px);border-bottom:3px solid var(--a)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--w);text-decoration:none;font-weight:800;letter-spacing:.04em;white-space:nowrap}
+.drop{width:30px;height:30px;flex:none}
+.brand small{display:block;font-weight:500;font-size:11px;letter-spacing:.12em;color:var(--cr)}
+.nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{color:var(--cr);text-decoration:none;font-size:14px;font-weight:500;padding:8px 12px;border-radius:6px;white-space:nowrap}
+.nav a:hover,.nav a:focus-visible{color:var(--w);background:rgba(255,255,255,.08);outline:none}
+.nav a.back{border:1px solid rgba(255,255,255,.25);color:var(--w)}
+
+/* hero */
+.hero{position:relative;background:var(--d1);color:var(--w);overflow:hidden;padding:0}
+.hero .bg{position:absolute;inset:0 0 0 42%;background:url(img/mat-bang.jpg) 30% 30%/cover no-repeat;opacity:.9}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(100deg,var(--d1) 0%,var(--d1) 40%,rgba(6,40,61,.82) 52%,rgba(6,40,61,.25) 75%,rgba(6,40,61,.1) 100%)}
+.hero .wave{position:absolute;left:0;right:0;bottom:-1px;height:70px;color:var(--w)}
+.hero .wrap{position:relative;padding-block:84px 120px;min-height:600px;display:flex;flex-direction:column;justify-content:center}
+.hero .inner{max-width:600px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--a)}
+.hero h1{font-size:clamp(34px,5vw,56px);font-weight:800;letter-spacing:-.01em;margin-top:10px}
+.hero .lead{margin-top:18px;color:var(--cr);font-size:17px;max-width:48ch}
+.stats{display:grid;grid-template-columns:repeat(4,auto);gap:28px 36px;margin-top:40px;justify-content:start}
+.stats b{display:block;font-size:30px;font-weight:800;color:var(--w);line-height:1.1}
+.stats b sup{font-size:.5em}
+.stats span{font-size:13px;color:var(--cr)}
+.hero .cap{position:absolute;right:24px;bottom:78px;font-size:12px;font-style:italic;color:rgba(255,255,255,.8)}
+
+/* headings */
+.head{margin-bottom:40px;max-width:880px}
+.head h2{font-size:clamp(26px,3.4vw,38px);font-weight:800;margin-top:8px}
+.head p{margin-top:12px;color:var(--mut);font-size:17px}
+.dark .head p{color:var(--cr)}
+
+/* owner */
+.owner{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:start}
+.owner .name{font-size:24px;font-weight:800;color:var(--d)}
+.owner p{margin-top:14px;color:var(--mut);text-align:justify}
+.facts{display:grid;gap:0;border-top:1px solid var(--line)}
+.facts div{display:grid;grid-template-columns:160px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.facts dt,.facts .k{color:var(--mut)}
+.facts .v{font-weight:600}
+
+/* overview cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--w);border:1px solid var(--line);border-radius:12px;padding:26px}
+.card .ic{width:44px;height:44px;border-radius:10px;background:var(--a-soft);color:var(--a-deep);display:grid;place-items:center;margin-bottom:16px}
+.card h3{font-size:18px;font-weight:700}
+.card p{margin-top:8px;color:var(--mut);font-size:15px}
+
+/* phases */
+.phases{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.phase{border-radius:14px;padding:30px;background:var(--d2);position:relative;overflow:hidden}
+.phase.two{background:var(--d)}
+.phase .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:var(--a);color:var(--w);padding:5px 12px;border-radius:30px}
+.phase .cap2{font-size:44px;font-weight:800;margin-top:16px;line-height:1}
+.phase .cap2 small{font-size:16px;font-weight:500;color:var(--cr);margin-left:6px}
+.phase ul{margin:20px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.phase li{display:grid;grid-template-columns:130px 1fr;gap:12px;font-size:15px;border-top:1px solid rgba(255,255,255,.12);padding-top:10px}
+.phase li span{color:var(--cr)}
+.phase .scope{margin-top:18px;color:var(--cr);font-size:15px}
+.total{margin-top:24px;display:flex;flex-wrap:wrap;gap:12px 32px;color:var(--cr);font-size:15px}
+.total b{color:var(--w)}
+
+/* plan */
+.plan{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:start}
+.plan figure{margin:0;background:var(--w);border:1px solid var(--line);border-radius:12px;padding:10px}
+.plan figure img{border-radius:6px}
+figcaption{font-size:13px;color:var(--mut);padding:10px 4px 2px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);font-weight:600;background:var(--g0)}
+td.r,th.r{text-align:right;white-space:nowrap}
+tr.sum td{font-weight:700;color:var(--d);border-bottom:2px solid var(--d)}
+tr.grp td{font-weight:700;background:var(--a-soft);color:var(--d)}
+.wells{margin-top:56px;display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:center}
+.wells ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.wells li{display:flex;justify-content:space-between;gap:12px;padding:10px 14px;background:var(--w);border:1px solid var(--line);border-radius:8px;font-size:15px}
+.wells li b{color:var(--d)}
+.wells h3{font-size:22px;font-weight:800}
+.wells p{color:var(--mut);margin-top:10px}
+
+/* process */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;counter-reset:s}
+.step{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:18px 16px;position:relative}
+.step::before{counter-increment:s;content:counter(s,decimal-leading-zero);display:block;font-size:12px;font-weight:700;color:var(--a);letter-spacing:.1em}
+.step b{display:block;margin-top:6px;font-size:16px}
+.step span{display:block;margin-top:4px;font-size:13px;color:var(--cr)}
+
+/* items */
+.items{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.item{border-top:3px solid var(--a);background:var(--w);padding:22px 4px 6px}
+.item .n{font-size:28px;font-weight:800;color:var(--d)}
+.item .n small{font-size:14px;font-weight:600;color:var(--mut)}
+.item h3{font-size:16px;font-weight:700;margin-top:4px}
+.item p{font-size:14px;color:var(--mut);margin-top:6px}
+.infra{margin-top:48px;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--w)}
+.infra div{padding:22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.infra div:nth-child(3n){border-right:0}
+.infra div:nth-last-child(-n+3){border-bottom:0}
+.infra h3{font-size:15px;font-weight:700;color:var(--a-deep);text-transform:uppercase;letter-spacing:.06em}
+.infra p{font-size:14px;color:var(--mut);margin-top:8px}
+
+/* timeline */
+.tl{position:relative;margin:0;padding:0;list-style:none}
+.tl::before{content:"";position:absolute;left:150px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl li{display:grid;grid-template-columns:150px 1fr;gap:0 36px;padding-bottom:30px;position:relative}
+.tl li::after{content:"";position:absolute;left:144px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--w);border:3px solid var(--a)}
+.tl li.hot::after{background:var(--a)}
+.tl time{font-weight:700;color:var(--d);text-align:right;padding-right:24px;font-variant-numeric:tabular-nums}
+.tl h3{font-size:17px;font-weight:700}
+.tl p{color:var(--mut);font-size:15px;margin-top:4px}
+.tl .doc{display:inline-block;margin-top:8px;font-size:12px;font-weight:600;color:var(--a-deep);background:var(--a-soft);padding:3px 10px;border-radius:20px}
+.tl a{color:var(--a-deep)}
+
+/* footer */
+.foot{background:var(--d1);color:var(--cr);padding:36px 0;font-size:14px}
+.foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot a{color:var(--w);text-decoration:none;font-weight:600}
+
+@media (max-width:960px){
+  .owner,.plan,.wells,.phases{grid-template-columns:1fr}
+  .cards,.items,.infra{grid-template-columns:1fr 1fr}
+  .flow{grid-template-columns:1fr 1fr}
+  .infra div{border-right:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
+  .infra div:nth-child(2n){border-right:0!important}
+  .stats{grid-template-columns:repeat(2,auto)}
+  .hero .bg{inset:0;opacity:.35}
+  .hero .shade{background:linear-gradient(180deg,rgba(6,40,61,.7),rgba(6,40,61,.95))}
+}
+@media (max-width:640px){
+  section{padding-block:60px}
+  .top .wrap{height:56px}
+  .brand small{display:none}
+  .nav a:not(.back){display:none}
+  .hero .wrap{padding-block:56px 100px;min-height:0}
+  .cards,.items,.infra{grid-template-columns:1fr}
+  .infra div{border-right:0!important}
+  .facts div{grid-template-columns:1fr;gap:2px}
+  .phase li{grid-template-columns:1fr;gap:2px}
+  .tl::before{left:7px}
+  .tl li{grid-template-columns:1fr;padding-left:32px}
+  .tl li::after{left:1px}
+  .tl time{text-align:left;padding:0}
+  .hero .cap{display:none}
+  table{font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">
+      <svg class="drop" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C16 3 6 14.5 6 20.5a10 10 0 0 0 20 0C26 14.5 16 3 16 3z" fill="#16A3C9"/><path d="M11.5 21a4.5 4.5 0 0 0 4.5 4.5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+      <span>PHÚ LÂM GLOBAL<small>NHÀ MÁY NƯỚC SẠCH</small></span>
+    </a>
+    <nav class="nav" aria-label="Mục lục">
+      <a href="#tong-quan">Tổng quan</a>
+      <a href="#giai-doan">Giai đoạn</a>
+      <a href="#quy-hoach">Quy hoạch</a>
+      <a href="#cong-nghe">Công nghệ</a>
+      <a href="#hang-muc">Hạng mục</a>
+      <a href="#tien-do">Tiến độ</a>
+      <a class="back" href="/#projects">← Các dự án</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="bg" role="img" aria-label="Bản đồ quy hoạch tổng mặt bằng nhà máy"></div>
+  <div class="shade"></div>
+  <div class="wrap">
+    <div class="inner">
+      <span class="eyebrow">Dự án cấp nước sinh hoạt · Tuyên Quang</span>
+      <h1>Nhà máy nước sạch Phú Lâm</h1>
+      <p class="lead">Nhà máy khai thác và cung cấp nước sinh hoạt đạt tiêu chuẩn Bộ Y tế cho phường Mỹ Lâm, tỉnh Tuyên Quang và các khu vực lân cận.</p>
+      <div class="stats">
+        <div><b class="num">6.000 m<sup>3</sup></b><span>công suất / ngày đêm</span></div>
+        <div><b class="num">3,66 ha</b><span>diện tích quy hoạch</span></div>
+        <div><b class="num">68 tỷ</b><span>tổng vốn đầu tư (đồng)</span></div>
+        <div><b class="num">50 năm</b><span>thời hạn dự án</span></div>
+      </div>
+    </div>
+  </div>
+  <span class="cap">Quy hoạch chi tiết tỷ lệ 1/500 – QĐ 548/QĐ-UBND</span>
+  <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 240 0, 480 70, 720 36 S 1200 10, 1440 40 V70 H0Z" fill="currentColor"/></svg>
+</section>
+
+<section id="chu-dau-tu">
+  <div class="wrap owner">
+    <div>
+      <span class="eyebrow">Chủ đầu tư</span>
+      <div class="name" style="margin-top:8px">Công ty Cổ phần Phú Lâm GLOBAL</div>
+      <p>Phú Lâm GLOBAL là doanh nghiệp tại Tuyên Quang, đầu tư xây dựng và vận hành nhà máy khai thác nước dưới đất, xử lý và cung cấp nước sinh hoạt cho người dân, tổ chức và cơ sở sản xuất kinh doanh tại phường Mỹ Lâm và các khu vực lân cận. Dự án được UBND tỉnh Tuyên Quang chấp thuận chủ trương đầu tư năm 2020 và điều chỉnh năm 2023.</p>
+    </div>
+    <div class="facts">
+      <div><span class="k">Trụ sở</span><span class="v">Tổ dân phố Tân Quang 11, phường Minh Xuân, tỉnh Tuyên Quang</span></div>
+      <div><span class="k">Địa điểm dự án</span><span class="v">Tổ dân phố Kim Phú 16, phường Mỹ Lâm, tỉnh Tuyên Quang</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="tong-quan" class="soft">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Tổng quan dự án</span>
+      <h2>Nguồn nước sạch ổn định cho phường Mỹ Lâm</h2>
+      <p>Nhà máy khai thác nước dưới đất từ 5 giếng khoan, xử lý tập trung và cấp nước sinh hoạt qua mạng tuyến ống cấp I, cấp II tới hộ gia đình, tổ chức và cơ sở sản xuất kinh doanh.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.5S5 10.5 5 15a7 7 0 0 0 14 0c0-4.5-7-12.5-7-12.5z"/></svg></div>
+        <h3>Mục tiêu</h3>
+        <p>Cung cấp nước sinh hoạt bảo đảm tiêu chuẩn của Bộ Y tế cho người dân và hoạt động dịch vụ của doanh nghiệp, tổ chức, cá nhân trên địa bàn.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
+        <h3>Vị trí</h3>
+        <p>Khu vực Kim Phú, phường Mỹ Lâm (trước đây là xã Kim Phú, thành phố Tuyên Quang), cạnh Quốc lộ 37. Nhà máy xử lý đặt tại thôn 16 cũ.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div>
+        <h3>Phạm vi cấp nước</h3>
+        <p>Giai đoạn 1 cấp tới trung tâm phường Mỹ Lâm; giai đoạn 2 mở rộng tuyến ống tới khu vực nhà máy chè Sông Lô và trung tâm xã Hoàng Khai.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="giai-doan" class="dark">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Quy mô đầu tư</span>
+      <h2>Hai giai đoạn, nâng công suất lên 6.000 m³/ngày đêm</h2>
+      <p>Theo Quyết định chấp thuận điều chỉnh chủ trương đầu tư số 543/QĐ-UBND ngày 31/12/2023 của UBND tỉnh Tuyên Quang.</p>
+    </div>
+    <div class="phases">
+      <div class="phase">
+        <span class="tag">Giai đoạn 1</span>
+        <div class="cap2 num">2.800<small>m³/ngày đêm</small></div>
+        <ul>
+          <li><span>Vốn đầu tư</span><b class="num">50 tỷ đồng</b></li>
+          <li><span>Diện tích đất</span><b class="num">25.000 m²</b></li>
+        </ul>
+        <p class="scope">Khoan thăm dò, khai thác; san nền; trạm bơm giếng cấp I, trạm biến áp; tuyến ống nước thô từ các giếng về nhà máy và tuyến ống cấp I tới trung tâm phường Mỹ Lâm; khu xử lý, bể chứa, trạm bơm cấp II, nhà Clo và hệ thống khử trùng.</p>
+      </div>
+      <div class="phase two">
+        <span class="tag">Giai đoạn 2</span>
+        <div class="cap2 num">6.000<small>m³/ngày đêm</small></div>
+        <ul>
+          <li><span>Vốn đầu tư</span><b class="num">18 tỷ đồng</b></li>
+          <li><span>Diện tích đất</span><b class="num">12.000 m²</b></li>
+        </ul>
+        <p class="scope">Khu nhà hành chính, xưởng cơ khí, nhà hóa chất, phòng thí nghiệm, bể chứa giai đoạn 2, bể lắng, bể chứa dự phòng chữa cháy; tuyến ống cấp I tới khu vực nhà máy chè Sông Lô, trung tâm xã Hoàng Khai và mạng lưới ống nhánh cấp II.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quy-hoach">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Quy hoạch chi tiết 1/500</span>
+      <h2>Tổng mặt bằng 36.623,5 m²</h2>
+      <p>Quy hoạch chi tiết được UBND thành phố Tuyên Quang phê duyệt tại Quyết định số 548/QĐ-UBND ngày 29/10/2021, gồm khu nhà máy kết hợp giếng KT-KP2 và 4 giếng khai thác vệ tinh.</p>
+    </div>
+    <div class="plan">
+      <figure>
+        <img src="img/mat-bang.jpg" alt="Bản đồ quy hoạch kiến trúc cảnh quan và sử dụng đất nhà máy và giếng khoan KT-KP2" width="1600" height="1707">
+        <figcaption>Bản đồ quy hoạch kiến trúc cảnh quan và sử dụng đất nhà máy, giếng khoan KT-KP2.</figcaption>
+      </figure>
+      <div>
+        <table>
+          <thead><tr><th>Hạng mục</th><th class="r">Diện tích (m²)</th><th class="r">Tỷ lệ</th></tr></thead>
+          <tbody>
+            <tr><td>Khối nhà hành chính, hội trường, trực vận hành</td><td class="r num">834</td><td class="r num">2,71%</td></tr>
+            <tr><td>Khối công trình xử lý (giai đoạn I và II)</td><td class="r num">2.110</td><td class="r num">6,86%</td></tr>
+            <tr><td>Trạm bơm cấp 2 và bể chứa nước sạch</td><td class="r num">760</td><td class="r num">2,47%</td></tr>
+            <tr><td>Nhà Clo, nhà hóa nghiệm, phòng thí nghiệm</td><td class="r num">600</td><td class="r num">1,96%</td></tr>
+            <tr><td>Sân phơi cát, hồ cô đặc và sân phơi bùn</td><td class="r num">1.020</td><td class="r num">3,32%</td></tr>
+            <tr><td>Xưởng cơ khí, nhà xe, nhà bảo vệ, trạm biến áp</td><td class="r num">820</td><td class="r num">2,67%</td></tr>
+            <tr><td>Cây xanh, thảm cỏ và hồ cảnh quan</td><td class="r num">13.118</td><td class="r num">42,69%</td></tr>
+            <tr><td>Hành lang an toàn lưới điện, bảo vệ nguồn nước</td><td class="r num">4.028</td><td class="r num">13,11%</td></tr>
+            <tr><td>Giao thông nội bộ, hạ tầng, giếng KT-KP2</td><td class="r num">7.440</td><td class="r num">24,21%</td></tr>
+            <tr class="sum"><td>Đất nhà máy và giếng KT-KP2</td><td class="r num">30.730</td><td class="r num">100%</td></tr>
+            <tr class="grp"><td colspan="3">Phạm vi quy hoạch</td></tr>
+            <tr><td>Khu nhà máy và giếng KT-KP2 (gồm hành lang đường bộ, đất hoàn trả thủy lợi)</td><td class="r num">33.520</td><td class="r"></td></tr>
+            <tr><td>4 giếng khai thác KT-KP3, KT-KP4, KT-KP5, KT-KP7</td><td class="r num">3.103,5</td><td class="r"></td></tr>
+            <tr class="sum"><td>Tổng diện tích quy hoạch</td><td class="r num">36.623,5</td><td class="r"></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="wells">
+      <div>
+        <span class="eyebrow">Nguồn nước</span>
+        <h3 style="margin-top:8px">5 giếng khai thác nước dưới đất</h3>
+        <p>Các giếng nằm dọc tuyến đường nội đồng và Quốc lộ 37, nối về nhà máy bằng tuyến ống nước thô. Dự án được UBND tỉnh cấp phép khai thác, sử dụng nước dưới đất theo Giấy phép số 27/GP-UBND ngày 17/8/2020.</p>
+        <ul>
+          <li><b>KT-KP2</b><span>Trong khuôn viên nhà máy</span></li>
+          <li><b>KT-KP3</b><span class="num">760 m²</span></li>
+          <li><b>KT-KP4</b><span class="num">1.900 m²</span></li>
+          <li><b>KT-KP5</b><span class="num">221,5 m²</span></li>
+          <li><b>KT-KP7</b><span class="num">222 m²</span></li>
+        </ul>
+      </div>
+      <figure style="margin:0;background:var(--w);border:1px solid var(--line);border-radius:12px;padding:10px">
+        <img src="img/lien-ket.jpg" alt="Sơ đồ liên kết nhà máy với các giếng khai thác" width="1400" height="937" style="border-radius:6px">
+        <figcaption>Sơ đồ liên kết nhà máy với các giếng khai thác và tuyến ống nước thô.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="cong-nghe" class="dark">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Dây chuyền xử lý</span>
+      <h2>Từ giếng khoan tới vòi nước</h2>
+      <p>Nước thô được xử lý qua các công trình lắng – lọc truyền thống, khử trùng bằng Clo và kiểm nghiệm mẫu trước khi cấp vào mạng lưới.</p>
+    </div>
+    <div class="flow">
+      <div class="step"><b>Giếng khoan</b><span>Trạm bơm giếng cấp I tại 5 giếng</span></div>
+      <div class="step"><b>Giàn mưa</b><span>Làm thoáng nước thô</span></div>
+      <div class="step"><b>Bể trộn &amp; phản ứng</b><span>Keo tụ tạp chất</span></div>
+      <div class="step"><b>Bể lắng</b><span>Tách cặn lơ lửng</span></div>
+      <div class="step"><b>Bể lọc</b><span>Lọc cát, rửa lọc định kỳ</span></div>
+      <div class="step"><b>Khử trùng Clo</b><span>Nhà Clo + hệ thống khử trùng</span></div>
+      <div class="step"><b>Bể chứa 1.000 m³</b><span>Bể bê tông cốt thép 4 ngăn</span></div>
+      <div class="step"><b>Trạm bơm cấp II</b><span>Đẩy nước vào mạng cấp I, cấp II</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="hang-muc" class="soft">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Hạng mục công trình</span>
+      <h2>Đã được cấp Giấy phép xây dựng</h2>
+      <p>UBND phường Mỹ Lâm cấp Giấy phép xây dựng số 09/GPXD/2025 ngày 09/9/2025 cho các công trình của nhà máy và giếng khoan KT-KP2.</p>
+    </div>
+    <div class="items">
+      <div class="item"><div class="n num">1.000 <small>m³</small></div><h3>Bể chứa nước sạch</h3><p>Kích thước 20,6 × 14,6 m, cao 5,15 m, bê tông cốt thép toàn khối, chia 4 ngăn.</p></div>
+      <div class="item"><div class="n num">480 <small>m²</small></div><h3>Nhà hành chính, hội trường, trực vận hành</h3><p>Hai khối nhà 1 tầng (320 m² và 160 m²), mái tôn, trần thạch cao.</p></div>
+      <div class="item"><div class="n num">160 <small>m²</small></div><h3>Trạm bơm cấp II</h3><p>Nhà cấp IV, nền bệ bơm bê tông mác 250.</p></div>
+      <div class="item"><div class="n num">175 <small>m²</small></div><h3>Nhà Clo và hệ thống khử trùng</h3><p>Kho hóa chất và khu kiểm nghiệm mẫu nước.</p></div>
+      <div class="item"><div class="n num">175 <small>m²</small></div><h3>Nhà hóa nghiệm, phòng thí nghiệm</h3><p>Kiểm nghiệm vật tư và chất lượng nước.</p></div>
+      <div class="item"><div class="n num">750 <small>m²</small></div><h3>Hồ cô đặc bùn, sân phơi bùn</h3><p>Kèm bể chứa bùn thu nước rửa lọc 3 ngăn.</p></div>
+      <div class="item"><div class="n num">300 <small>m²</small></div><h3>Xưởng cơ khí và nhà kho</h3><p>Khung thép, vách panen, nhịp 10 m.</p></div>
+      <div class="item"><div class="n num">2.865 <small>m²</small></div><h3>Đường bê tông nội bộ</h3><p>Bê tông mác 300 dày 18 cm trên lớp cấp phối đá dăm.</p></div>
+      <div class="item"><div class="n num">17.679 <small>m²</small></div><h3>San nền khu xử lý</h3><p>Cao độ san nền trung bình +30,00 m, độ chặt K ≥ 0,85.</p></div>
+    </div>
+
+    <div class="infra">
+      <div><h3>Giao thông</h3><p>Đường đối ngoại chỉ giới 17,5 m; trục chính nội bộ lòng đường 10,5 m; đường tới các giếng lòng 3,5 m.</p></div>
+      <div><h3>Cấp điện</h3><p>Trạm biến áp 400 kVA lấy từ lưới 35 kV, kèm trạm phát điện dự phòng.</p></div>
+      <div><h3>Cấp nước &amp; cứu hỏa</h3><p>Nước từ trạm bơm cấp II phục vụ sản xuất, sinh hoạt; họng cứu hỏa có mạng phân phối riêng.</p></div>
+      <div><h3>Thoát nước mưa</h3><p>Cống nhánh 400 × 600, cống chính 600 × 800 dẫn ra hồ cảnh quan và suối lân cận.</p></div>
+      <div><h3>Nước thải</h3><p>Nước thải sinh hoạt được xử lý trước khi thoát ra hệ thống thoát nước chung.</p></div>
+      <div><h3>Môi trường</h3><p>Hành lang bảo vệ nguồn nước 4.028 m²; chất thải rắn thu gom về khu xử lý tập trung.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="tien-do">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Hồ sơ pháp lý &amp; tiến độ</span>
+      <h2>Các mốc chính của dự án</h2>
+    </div>
+    <ol class="tl">
+      <li><time>17/8/2020</time><div><h3>Cấp phép khai thác nước dưới đất</h3><p>UBND tỉnh Tuyên Quang cấp phép cho Công ty sử dụng, khai thác nước dưới đất tại xã Kim Phú.</p><span class="doc">Giấy phép 27/GP-UBND</span></div></li>
+      <li><time>25/11/2020</time><div><h3>Chấp thuận chủ trương đầu tư</h3><p>UBND tỉnh chấp thuận chủ trương dự án, thời hạn thực hiện 50 năm.</p><span class="doc">QĐ 587/QĐ-UBND</span></div></li>
+      <li><time>11/6/2021</time><div><h3>Phê duyệt nhiệm vụ quy hoạch chi tiết</h3><p>UBND thành phố Tuyên Quang phê duyệt nhiệm vụ quy hoạch chi tiết nhà máy.</p><span class="doc">QĐ 221/QĐ-UBND</span></div></li>
+      <li><time>29/10/2021</time><div><h3>Phê duyệt quy hoạch chi tiết 1/500</h3><p>Tổng diện tích quy hoạch 36.623,5 m² gồm nhà máy và 5 giếng khai thác.</p><span class="doc">QĐ 548/QĐ-UBND</span></div></li>
+      <li><time>31/12/2023</time><div><h3>Điều chỉnh chủ trương đầu tư</h3><p>Nâng tổng vốn đầu tư lên 68 tỷ đồng, mở rộng phạm vi tuyến ống cấp nước.</p><span class="doc">QĐ 543/QĐ-UBND</span></div></li>
+      <li><time>09/9/2025</time><div><h3>Cấp Giấy phép xây dựng</h3><p>UBND phường Mỹ Lâm cấp phép xây dựng các công trình nhà máy và giếng KT-KP2.</p><span class="doc">GPXD 09/GPXD/2025</span></div></li>
+      <li class="hot"><time>15/7/2026</time><div><h3>Ký hợp đồng tín dụng đầu tư</h3><p>Quỹ Đầu tư phát triển tỉnh Tuyên Quang đồng ý cho vay 35 tỷ đồng để triển khai dự án. <a href="http://quydtpt.tuyenquang.gov.vn/DetailView/13555/5/Quy-Dau-tu-phat-trien-tinh-Tuyen-Quang-ky-ket-hop-dong-tin-dung-dau-tu-Du-an-Nha-may-khai-thac-va-cung-cap-nuoc-sinh-hoat-cho-phuong-My-Lam-tinh-Tuyen-Quang-va-cac-khu-vuc-lan-can.html" target="_blank" rel="noopener">Xem tin →</a></p><span class="doc">Quỹ ĐTPT Tuyên Quang</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Nhà máy nước sạch Phú Lâm · Công ty Cổ phần Phú Lâm GLOBAL</span>
+    <a href="/#projects">← Các dự án khác</a>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nhà máy chè Kia Tăng</title>
+<meta name="description" content="Nhà máy chế biến các sản phẩm chè đặc sản (chè công phu) chất lượng cao của Công ty Cổ phần Chè núi Kia Tăng tại xã Hồng Thái, tỉnh Tuyên Quang – công suất 5.000 kg/ngày.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,600;0,700;1,500&display=swap">
+<style>
+:root{
+  color-scheme: light;
+  --d1:#14261C; --d:#1E3A2B; --d2:#2A4D39;
+  --a:#C8963E; --a-deep:#9C7024; --a-soft:#F6EDDC;
+  --g0:#F7F5EF; --line:#E2DDD0;
+  --tx:#1F2B24; --mut:#66705F; --cr:#D9D2BE; --w:#FFFFFF;
+  --f:"Be Vietnam Pro","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --serif:"Lora",Georgia,serif;
+  --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--w);color:var(--tx);font-family:var(--f);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.2;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-inline:24px}
+section{padding-block:84px;scroll-margin-top:68px}
+.num{font-variant-numeric:tabular-nums}
+.soft{background:var(--g0)}
+.dark{background:var(--d1);color:var(--w)}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(20,38,28,.96);backdrop-filter:blur(8px);border-bottom:3px solid var(--a)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--w);text-decoration:none;font-weight:800;letter-spacing:.04em;white-space:nowrap}
+.leaf{width:30px;height:30px;flex:none}
+.brand small{display:block;font-weight:500;font-size:11px;letter-spacing:.12em;color:var(--cr)}
+.nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{color:var(--cr);text-decoration:none;font-size:14px;font-weight:500;padding:8px 12px;border-radius:6px;white-space:nowrap}
+.nav a:hover,.nav a:focus-visible{color:var(--w);background:rgba(255,255,255,.08);outline:none}
+.nav a.back{border:1px solid rgba(255,255,255,.25);color:var(--w)}
+
+/* hero */
+.hero{position:relative;color:var(--w);overflow:hidden;padding:0;background:var(--d1)}
+.hero .bg{position:absolute;inset:0;background:url(img/phoi-canh-ngay.jpg) center 40%/cover no-repeat}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,38,28,.94) 0%,rgba(20,38,28,.82) 36%,rgba(20,38,28,.25) 66%,rgba(20,38,28,0) 100%),linear-gradient(0deg,rgba(20,38,28,.6),rgba(20,38,28,0) 40%)}
+.hero .wrap{position:relative;padding-block:96px 72px;min-height:620px;display:flex;flex-direction:column;justify-content:center}
+.hero .inner{max-width:590px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--a)}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,5.2vw,60px);font-weight:700;margin-top:10px}
+.hero .lead{margin-top:18px;color:#E9E4D4;font-size:17px;max-width:48ch}
+.stats{display:grid;grid-template-columns:repeat(4,auto);gap:28px 36px;margin-top:40px;justify-content:start}
+.stats b{display:block;font-size:30px;font-weight:800;color:var(--w);line-height:1.1}
+.stats span{font-size:13px;color:var(--cr);white-space:nowrap}
+.hero .cap{position:absolute;right:24px;bottom:16px;font-size:12px;font-style:italic;color:rgba(255,255,255,.85)}
+
+/* headings */
+.head{margin-bottom:40px;max-width:880px}
+.head h2{font-family:var(--serif);font-size:clamp(26px,3.4vw,40px);font-weight:700;margin-top:8px}
+.head p{margin-top:12px;color:var(--mut);font-size:17px}
+.dark .head p{color:var(--cr)}
+
+/* owner */
+.owner{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:start}
+.owner .name{font-family:var(--serif);font-size:26px;font-weight:700;color:var(--d);margin-top:8px}
+.owner p{margin-top:14px;color:var(--mut);text-align:justify}
+.facts{display:grid;border-top:1px solid var(--line)}
+.facts div{display:grid;grid-template-columns:160px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.facts .k{color:var(--mut)}
+.facts .v{font-weight:600}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--w);border:1px solid var(--line);border-radius:12px;padding:26px}
+.card .ic{width:44px;height:44px;border-radius:10px;background:var(--a-soft);color:var(--a-deep);display:grid;place-items:center;margin-bottom:16px}
+.card h3{font-size:18px;font-weight:700}
+.card p{margin-top:8px;color:var(--mut);font-size:15px}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:1.6fr 1fr;grid-template-rows:auto auto;gap:16px}
+.gallery figure{margin:0;position:relative;border-radius:12px;overflow:hidden;background:#000}
+.gallery figure.big{grid-row:span 2}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 18px 14px;font-size:13px;color:#fff;background:linear-gradient(0deg,rgba(0,0,0,.65),rgba(0,0,0,0))}
+
+/* plan */
+.plan figure{margin:0 0 32px;background:var(--w);border:1px solid var(--line);border-radius:12px;padding:10px}
+.plan figure img{border-radius:6px}
+figcaption.c{font-size:13px;color:var(--mut);padding:10px 4px 2px}
+.tables{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+.tables h3{font-size:16px;font-weight:700;color:var(--d);margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);font-weight:600;background:var(--g0)}
+td.r,th.r{text-align:right;white-space:nowrap}
+tr.sum td{font-weight:700;color:var(--d);border-bottom:2px solid var(--d)}
+.grand{margin-top:24px;display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--d);color:var(--w);border-radius:10px;padding:16px 20px}
+.grand b{font-size:22px}
+
+/* items */
+.items{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.item{border-top:3px solid var(--a);background:var(--w);padding:22px 4px 6px}
+.item .n{font-size:28px;font-weight:800;color:var(--d)}
+.item .n small{font-size:14px;font-weight:600;color:var(--mut)}
+.item h3{font-size:16px;font-weight:700;margin-top:4px}
+.item p{font-size:14px;color:var(--mut);margin-top:6px}
+
+/* infra */
+.infra{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid rgba(255,255,255,.14);border-radius:12px;overflow:hidden}
+.infra div{padding:24px;border-right:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14)}
+.infra div:nth-child(3n){border-right:0}
+.infra div:nth-last-child(-n+3){border-bottom:0}
+.infra h3{font-size:14px;font-weight:700;color:var(--a);text-transform:uppercase;letter-spacing:.08em}
+.infra p{font-size:15px;color:var(--cr);margin-top:8px}
+
+/* timeline */
+.tl{position:relative;margin:0;padding:0;list-style:none}
+.tl::before{content:"";position:absolute;left:150px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl li{display:grid;grid-template-columns:150px 1fr;gap:0 36px;padding-bottom:30px;position:relative}
+.tl li::after{content:"";position:absolute;left:144px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--w);border:3px solid var(--a)}
+.tl li.hot::after{background:var(--a)}
+.tl li.plan::after{border-style:dashed;border-color:var(--d2)}
+.tl time{font-weight:700;color:var(--d);text-align:right;padding-right:24px;font-variant-numeric:tabular-nums}
+.tl h3{font-size:17px;font-weight:700}
+.tl p{color:var(--mut);font-size:15px;margin-top:4px}
+.tl .doc{display:inline-block;margin-top:8px;font-size:12px;font-weight:600;color:var(--a-deep);background:var(--a-soft);padding:3px 10px;border-radius:20px}
+.tl .doc.next{color:var(--d);background:#E4EDE6}
+
+/* footer */
+.foot{background:var(--d1);color:var(--cr);padding:36px 0;font-size:14px}
+.foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot a{color:var(--w);text-decoration:none;font-weight:600}
+
+@media (max-width:960px){
+  .owner,.tables{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr 1fr}
+  .items{grid-template-columns:1fr 1fr}
+  .infra{grid-template-columns:1fr 1fr}
+  .infra div{border-right:1px solid rgba(255,255,255,.14)!important;border-bottom:1px solid rgba(255,255,255,.14)!important}
+  .infra div:nth-child(2n){border-right:0!important}
+  .stats{grid-template-columns:repeat(2,auto)}
+  .gallery{grid-template-columns:1fr}
+  .gallery figure.big{grid-row:auto}
+  .hero .shade{background:linear-gradient(180deg,rgba(20,38,28,.55),rgba(20,38,28,.92))}
+}
+@media (max-width:640px){
+  section{padding-block:60px}
+  .top .wrap{height:56px}
+  .brand small{display:none}
+  .nav a:not(.back){display:none}
+  .hero .wrap{padding-block:64px 56px;min-height:0}
+  .cards,.items,.infra{grid-template-columns:1fr}
+  .infra div{border-right:0!important}
+  .facts div{grid-template-columns:1fr;gap:2px}
+  .tl::before{left:7px}
+  .tl li{grid-template-columns:1fr;padding-left:32px}
+  .tl li::after{left:1px}
+  .tl time{text-align:left;padding:0}
+  .hero .cap{display:none}
+  table{font-size:13px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#">
+      <svg class="leaf" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26C6 13 15 5 27 5c0 13-8 21-21 21z" fill="#C8963E"/><path d="M7 25C12 19 17 14 23 10" stroke="#14261C" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+      <span>CHÈ NÚI KIA TĂNG<small>NHÀ MÁY CHẾ BIẾN CHÈ</small></span>
+    </a>
+    <nav class="nav" aria-label="Mục lục">
+      <a href="#tong-quan">Tổng quan</a>
+      <a href="#phoi-canh">Phối cảnh</a>
+      <a href="#quy-hoach">Quy hoạch</a>
+      <a href="#hang-muc">Hạng mục</a>
+      <a href="#tien-do">Tiến độ</a>
+      <a class="back" href="/#projects">← Các dự án</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="bg" role="img" aria-label="Phối cảnh nhà máy chè Kia Tăng trên sườn đồi chè"></div>
+  <div class="shade"></div>
+  <div class="wrap">
+    <div class="inner">
+      <span class="eyebrow">Chè đặc sản · Hồng Thái, Tuyên Quang</span>
+      <h1>Nhà máy chè Kia Tăng</h1>
+      <p class="lead">Nhà máy chế biến các sản phẩm chè đặc sản (chè công phu) chất lượng cao, đặt giữa vùng chè núi cao xã Hồng Thái, phục vụ thị trường trong nước và xuất khẩu.</p>
+      <div class="stats">
+        <div><b class="num">5.000 kg</b><span>công suất chế biến / ngày</span></div>
+        <div><b class="num">2,5 ha</b><span>diện tích quy hoạch</span></div>
+        <div><b class="num">35 tỷ</b><span>tổng vốn đầu tư (đồng)</span></div>
+        <div><b class="num">50 năm</b><span>thời hạn dự án</span></div>
+      </div>
+    </div>
+  </div>
+  <span class="cap">Phối cảnh nhà máy</span>
+</section>
+
+<section id="chu-dau-tu">
+  <div class="wrap owner">
+    <div>
+      <span class="eyebrow">Chủ đầu tư</span>
+      <div class="name">Công ty Cổ phần Chè núi Kia Tăng</div>
+      <p>Chè núi Kia Tăng là doanh nghiệp tại xã Hồng Thái, tỉnh Tuyên Quang, thành lập năm 2015, gắn với vùng chè núi cao của địa phương. Dự án nhà máy được UBND tỉnh Tuyên Quang chấp thuận chủ trương đầu tư từ năm 2017 và điều chỉnh gần nhất vào tháng 6/2026.</p>
+    </div>
+    <div class="facts">
+      <div><span class="k">Trụ sở</span><span class="v">Thôn Khau Tràng, xã Hồng Thái, tỉnh Tuyên Quang</span></div>
+      <div><span class="k">Địa điểm dự án</span><span class="v">Thôn Khuổi Phầy, xã Hồng Thái, tỉnh Tuyên Quang</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="tong-quan" class="soft">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Tổng quan dự án</span>
+      <h2>Chế biến chè đặc sản ngay tại vùng nguyên liệu</h2>
+      <p>Nhà máy đặt trên sườn đồi ở cao độ khoảng 835–842 m, ven tuyến đường ĐH.04, gồm khu sản xuất, văn phòng và không gian trưng bày, giới thiệu văn hóa chè địa phương.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 19C5 10 11 4 20 4c0 9-6 15-15 15z"/><path d="M5 19l8-8"/></svg></div>
+        <h3>Mục tiêu</h3>
+        <p>Xây dựng nhà máy chế biến chè đặc sản đáp ứng nhu cầu trong nước và xuất khẩu; tạo việc làm, tăng thu nhập, góp phần phát triển kinh tế địa phương.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 20l6-10 4 6 3-4 5 8z"/></svg></div>
+        <h3>Vị trí</h3>
+        <p>Thôn Khuổi Phầy, xã Hồng Thái (trước đây thuộc huyện Na Hang), tiếp giáp đường ĐH.04, xung quanh là đồi chè và đất trồng cây lâu năm.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3"/></svg></div>
+        <h3>Văn hóa chè</h3>
+        <p>Cửa hàng trưng bày sản phẩm và giới thiệu văn hóa chè địa phương, kết hợp khuôn viên cây xanh, đón khách tham quan vùng chè.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="phoi-canh" class="dark">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Phối cảnh</span>
+      <h2>Kiến trúc hòa vào ruộng bậc thang chè</h2>
+      <p>Các khối nhà mái dốc chạy theo đường đồng mức, kết hợp các khối kính cong và vườn cây xanh, giữ nguyên địa hình đồi tự nhiên.</p>
+    </div>
+    <div class="gallery">
+      <figure class="big"><img src="img/phoi-canh-dem.jpg" alt="Phối cảnh nhà máy về đêm" width="1339" height="656"><figcaption>Toàn cảnh nhà máy lúc chiều tối</figcaption></figure>
+      <figure><img src="img/phoi-canh-ngay.jpg" alt="Phối cảnh nhà máy ban ngày" width="1280" height="778"><figcaption>Khu nhà xưởng và cửa hàng trưng bày</figcaption></figure>
+      <figure><img src="img/phoi-canh-tren-cao.jpg" alt="Phối cảnh nhà máy nhìn từ trên cao" width="1280" height="674"><figcaption>Nhìn từ trên cao</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="quy-hoach">
+  <div class="wrap plan">
+    <div class="head">
+      <span class="eyebrow">Quy hoạch chi tiết 1/500</span>
+      <h2>Tổng diện tích quy hoạch 25.000 m²</h2>
+      <p>Đồ án quy hoạch chi tiết được UBND huyện Na Hang phê duyệt tại Quyết định số 365/QĐ-UBND ngày 11/6/2025, gồm khu nhà máy 10.000 m² và khu hạ tầng giao thông kết nối, bãi đỗ xe 15.000 m².</p>
+    </div>
+    <figure>
+      <img src="img/quy-hoach.jpg" alt="Sơ đồ tổ chức không gian kiến trúc cảnh quan nhà máy chè" width="1438" height="1037">
+      <figcaption class="c">Sơ đồ tổ chức không gian kiến trúc, cảnh quan – quy hoạch chi tiết tỷ lệ 1/500.</figcaption>
+    </figure>
+    <div class="tables">
+      <div>
+        <h3>A. Khu nhà máy chế biến chè</h3>
+        <table>
+          <thead><tr><th>Hạng mục</th><th class="r">Diện tích (m²)</th><th class="r">Tỷ lệ</th></tr></thead>
+          <tbody>
+            <tr><td>Nhà xưởng chế biến + kho (2 tầng)</td><td class="r num">1.650</td><td class="r num">16,50%</td></tr>
+            <tr><td>Cửa hàng trưng bày, giới thiệu văn hóa chè</td><td class="r num">848</td><td class="r num">8,48%</td></tr>
+            <tr><td>Văn phòng điều hành (2 tầng)</td><td class="r num">540</td><td class="r num">5,40%</td></tr>
+            <tr><td>Nhà ăn, nhà vệ sinh chung (3 tầng)</td><td class="r num">317</td><td class="r num">3,17%</td></tr>
+            <tr><td>Nhà bảo vệ</td><td class="r num">38</td><td class="r num">0,38%</td></tr>
+            <tr><td>Hạ tầng kỹ thuật (trạm bơm, bể nước, trạm biến áp)</td><td class="r num">325</td><td class="r num">3,25%</td></tr>
+            <tr><td>Cây xanh</td><td class="r num">2.210</td><td class="r num">22,10%</td></tr>
+            <tr><td>Giao thông, sân đường nội bộ</td><td class="r num">4.072</td><td class="r num">40,72%</td></tr>
+            <tr class="sum"><td>Cộng</td><td class="r num">10.000</td><td class="r num">100%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <h3>B. Hạ tầng giao thông kết nối và bãi đỗ xe</h3>
+        <table>
+          <thead><tr><th>Hạng mục</th><th class="r">Diện tích (m²)</th><th class="r">Tỷ lệ</th></tr></thead>
+          <tbody>
+            <tr><td>Giao thông kết nối nhà máy và bãi đỗ xe</td><td class="r num">6.004</td><td class="r num">40,02%</td></tr>
+            <tr><td>Cây xanh cách ly</td><td class="r num">4.000</td><td class="r num">26,66%</td></tr>
+            <tr><td>Kè taluy</td><td class="r num">3.643</td><td class="r num">24,28%</td></tr>
+            <tr><td>Bãi đỗ xe (3 bãi)</td><td class="r num">1.353</td><td class="r num">9,02%</td></tr>
+            <tr class="sum"><td>Cộng</td><td class="r num">15.000</td><td class="r num">100%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="grand"><span>Tổng diện tích quy hoạch (A + B)</span><b class="num">25.000 m²</b></div>
+  </div>
+</section>
+
+<section id="hang-muc" class="soft">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Hạng mục công trình</span>
+      <h2>Khu sản xuất, điều hành và đón khách</h2>
+      <p>Mật độ xây dựng khu nhà máy 33,93%; các công trình từ 1 đến 3 tầng, bố trí bám theo địa hình để hạn chế đào đắp.</p>
+    </div>
+    <div class="items">
+      <div class="item"><div class="n num">1.650 <small>m²</small></div><h3>Nhà xưởng chế biến và kho</h3><p>2 tầng, dây chuyền chế biến chè công suất 5.000 kg/ngày.</p></div>
+      <div class="item"><div class="n num">848 <small>m²</small></div><h3>Cửa hàng trưng bày</h3><p>Trưng bày sản phẩm và giới thiệu văn hóa chè địa phương.</p></div>
+      <div class="item"><div class="n num">540 <small>m²</small></div><h3>Văn phòng điều hành</h3><p>Nhà 2 tầng.</p></div>
+      <div class="item"><div class="n num">317 <small>m²</small></div><h3>Nhà ăn, vệ sinh chung</h3><p>Nhà 3 tầng phục vụ cán bộ, công nhân.</p></div>
+      <div class="item"><div class="n num">1.353 <small>m²</small></div><h3>Bãi đỗ xe</h3><p>3 bãi đỗ xe phục vụ khách tham quan và vận chuyển.</p></div>
+      <div class="item"><div class="n num">3.643 <small>m²</small></div><h3>Kè taluy</h3><p>Ổn định mái dốc các tuyến đường và mặt bằng nhà máy.</p></div>
+      <div class="item"><div class="n num">6.210 <small>m²</small></div><h3>Cây xanh</h3><p>Cây xanh cảnh quan trong nhà máy và dải cây xanh cách ly.</p></div>
+      <div class="item"><div class="n num">500 <small>kVA</small></div><h3>Trạm biến áp</h3><p>Trạm hợp bộ 35/0,4 kV, kèm nguồn điện dự phòng.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="ha-tang" class="dark">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Hạ tầng kỹ thuật</span>
+      <h2>Đồng bộ, tôn trọng địa hình tự nhiên</h2>
+    </div>
+    <div class="infra">
+      <div><h3>San nền</h3><p>Cốt san nền trung bình +835,0 m đến +842,0 m; bám cốt hiện trạng, hạn chế tối đa khối lượng đào đắp.</p></div>
+      <div><h3>Giao thông</h3><p>Tiếp giáp đường ĐH.04 (mặt cắt 31 m, lòng đường 11 m); đường nội bộ bê tông xi măng lòng 7,5 m.</p></div>
+      <div><h3>Cấp nước</h3><p>Nguồn nước suối trên núi, qua hệ thống xử lý, bể chứa và trạm bơm; mạng vòng D110 trên các trục đường.</p></div>
+      <div><h3>Cấp điện</h3><p>Trạm biến áp 500 kVA; nguồn dự phòng bảo đảm 50–60% công suất phụ tải khi mất điện lưới.</p></div>
+      <div><h3>Thoát nước &amp; môi trường</h3><p>Rãnh B300, cống D600 thoát ra tuyến chung; nước thải xử lý qua bể tự hoại; rác thu gom trong ngày.</p></div>
+      <div><h3>Phòng cháy</h3><p>Đường nội bộ cho xe cứu hỏa tiếp cận mọi công trình; họng cứu hỏa trên tuyến D110 và bể nước PCCC riêng.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="tien-do">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Hồ sơ pháp lý &amp; tiến độ</span>
+      <h2>Các mốc chính của dự án</h2>
+    </div>
+    <ol class="tl">
+      <li><time>13/11/2017</time><div><h3>Chấp thuận chủ trương đầu tư</h3><p>UBND tỉnh Tuyên Quang chấp thuận Công ty Cổ phần Chè núi Kia Tăng thực hiện dự án, công suất 5.000 kg/ngày, thời hạn 50 năm.</p><span class="doc">QĐ 392/QĐ-UBND</span></div></li>
+      <li><time>06/5/2022</time><div><h3>Điều chỉnh chủ trương lần 1</h3><p>Điều chỉnh tiến độ thực hiện dự án.</p><span class="doc">QĐ 276/QĐ-UBND</span></div></li>
+      <li><time>21/01/2025</time><div><h3>Điều chỉnh chủ trương lần 2</h3><p>Mở rộng quy mô lên khoảng 25.000 m² (bổ sung hạ tầng giao thông kết nối, bãi đỗ xe và cửa hàng giới thiệu văn hóa chè); tổng vốn đầu tư 35 tỷ đồng.</p><span class="doc">QĐ 22/QĐ-UBND</span></div></li>
+      <li><time>12/4/2025</time><div><h3>Phê duyệt nhiệm vụ quy hoạch chi tiết</h3><p>UBND huyện Na Hang phê duyệt nhiệm vụ quy hoạch chi tiết xây dựng.</p><span class="doc">QĐ 167/QĐ-UBND</span></div></li>
+      <li><time>11/6/2025</time><div><h3>Phê duyệt quy hoạch chi tiết 1/500</h3><p>Tổng diện tích quy hoạch 25.000 m², được Sở Xây dựng tỉnh Tuyên Quang thỏa thuận.</p><span class="doc">QĐ 365/QĐ-UBND</span></div></li>
+      <li class="hot"><time>19/6/2026</time><div><h3>Điều chỉnh chủ trương lần 3</h3><p>Cập nhật địa điểm theo địa giới mới (xã Hồng Thái, tỉnh Tuyên Quang) và tiến độ thực hiện dự án.</p><span class="doc">QĐ 1588/QĐ-UBND</span></div></li>
+      <li class="plan"><time>Q.IV/2026 – Q.IV/2027</time><div><h3>Khởi công và đưa nhà máy vào hoạt động</h3><p>Xây dựng nhà máy và hoàn thành đưa dự án vào hoạt động theo tiến độ được duyệt.</p><span class="doc next">Kế hoạch</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Nhà máy chè Kia Tăng · Công ty Cổ phần Chè núi Kia Tăng</span>
+    <a href="/#projects">← Các dự án khác</a>
+  </div>
+</footer>
+
+</body>
+</html>
